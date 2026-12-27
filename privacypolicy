@@ -1,50 +1,90 @@
-# Privacy Policy — Dear Me
+# Privacy Policy — Dear Again
 
-**Effective date:** February 2025
+**Effective date:** 27 December 2026
 
-Dear Me is a private journaling app. Your privacy is important to us.
+Dear Again is a private journaling app. You do not need an account, and we do not run analytics or advertising in the app. On Android, Google's on-device ML Kit sends Google limited technical diagnostics, never your journal or photos (see On-device features).
 
 ## Data We Collect
 
-We do **not** collect, transmit, or store your personal data on any server. The app works entirely on your device.
+We do **not** collect, receive, or store your journal. Your entries, letters, photos, and settings are kept on your device unless you choose to copy them elsewhere.
 
 ## Data Stored on Your Device
 
-All data stays on your device:
+- **Journal entries** — text, titles, prompts, moods, tags, and drawings
+- **Photos** — images you attach to entries
+- **Letters** — letters sealed for your future or past self
+- **Milestones and goals** — streaks, milestones and writing goals
+- **App settings** — theme, notifications, and lock preferences
 
-- **Journal entries** — text, titles, prompts, moods
-- **Photos** — images you attach to entries (stored in the app's private storage)
-- **Time capsules** — messages to your future self
-- **Achievements and goals** — streaks and writing goals
-- **App settings** — theme, notifications, lock preferences
+## On-device features
+
+Dear Again offers two optional features that look at your photos. Both run entirely on your device; your photos and journal text are never uploaded to Dear Again or to any AI provider.
+
+- **Read a photo while writing.** When you tap Read photo, the app finds any text in that photo. You choose whether to add it to your entry.
+- **Memory Threads.** Only when you choose to create one, the app reads the text in the photos of your recent entries and notes what they show (for example "beach" or "coffee"). On devices that support it, an on-device language model then writes a short story from that and your journal entries; on other devices, Dear Again writes a simpler summary itself. The thread is saved on your device, is not included in backups, and is removed by Clear My Data, when an entry it draws on is deleted, or when the app is deleted and installed again.
+
+**On iPhone and iPad** this uses Apple's Vision framework and, on devices with Apple Intelligence, Apple's on-device Foundation Models.
+
+**On Android** this uses Google's ML Kit text recognition and image labeling, which run on your device, and, on phones that offer it, Gemini Nano through Android's AICore, which also runs on your device. ML Kit sends Google limited technical diagnostics to keep these features working and improve them: device and app information (such as the device model, Android version and app version), performance and error information, the size of the input and output, and an identifier for diagnostics. It never sends your photos, the text found in them, or your journal. Google encrypts this data in transit and says it does not pass it to third parties. Learn more at https://developers.google.com/ml-kit/android-data-disclosure.
+
+Earlier versions offered an optional Reflection Companion. When a user turned it on, the entry they had just written could be sent to our reflection service, which used Google Gemini to generate a response. This feature is turned off in this release. Memory Threads are an on-device feature and do not send your journal or photos to that service.
+
+## Backups
+
+**iCloud Backup (iPhone and iPad, optional).** Automatic iCloud Backup is **off by default**. If you turn it on, Dear Again saves a copy of your journal to your own iCloud Drive once a day. You can also save a single copy with Back Up Now.
+
+- A backup includes your journal entries, photos, drawings, goals, and all letters, including letters that are still sealed
+- Backups are stored in your iCloud account and protected by Apple. Dear Again does not add its own encryption, and we cannot access them
+- The 3 newest automatic backups from each device are kept
+- You can turn automatic backup off at any time. Existing backups remain in iCloud Drive until you delete them in the Files app
+
+**Apple device backups.** If iCloud Backup or computer backup is turned on for your device in its Settings, Apple may include Dear Again's data in that device backup. Apple's settings control this, not Dear Again.
+
+**Backup files.** If you export a backup file, you choose where it goes. Exported files are not encrypted by Dear Again, so keep them somewhere safe.
+
+**Android.** Dear Again opts out of Android's automatic app backup.
 
 ## Security
 
-- **Lock** — Optional PIN or biometric lock using your device's fingerprint/face recognition
-- **Secure storage** — PIN and encryption keys are stored in your device's secure storage (Keychain on iOS, EncryptedSharedPreferences on Android)
-- **Biometrics** — We never store or transmit your biometric data; it is handled by your device's operating system
+- **Lock** — Optional PIN or biometric lock using your device's fingerprint or face recognition
+- **Secure storage** — Your PIN is stored as a salted hash in your device's secure storage (Keychain on iOS, EncryptedSharedPreferences on Android)
+- **Biometrics** — We never store or transmit your biometric data. It is handled by your device's operating system
 
 ## Permissions
 
 The app may request:
 
-- **Notifications** — to remind you to journal (optional)
-- **Camera / Photos** — to add photos to entries (optional)
-- **Internet** — used only to load fonts (optional; app works fully offline)
+- **Notifications** — for reminders you turn on (optional)
+- **Camera and Photos** — to add photos to entries (optional)
+- **Microphone and Speech Recognition** — for voice typing (optional). Your device's speech recognition service converts speech to text, and Apple or Google may process that audio under their own privacy policies
+- **Internet** — to reach iCloud if you use iCloud Backup, to check a Dear Again Plus subscription with Apple, and, on Android, for ML Kit's diagnostics and model updates described above. Your journal is never sent
+
+## Purchases
+
+Dear Again Plus is an optional subscription on iPhone and iPad, sold through Apple's App Store. Apple handles the payment; we never see your name, Apple ID, or payment details. The app asks Apple only whether a subscription is active on your device. You can manage or cancel it in your Apple ID's subscription settings.
+
+On Android, every feature is free and there are no in-app purchases.
 
 ## Data Sharing
 
-- We do **not** sell, share, or share your data with third parties
-- If you use **Export** or **Share**, you choose where the data goes (e.g. email, messaging apps). Data leaves your device only when you share it yourself
+- We do **not** sell your data
+- We do **not** share your journal with third parties
+- If you use **Export** or **Share**, you choose where the data goes
 
 ## Data Deletion
 
-- Uninstalling the app removes all data from your device
-- You can delete individual entries or export your data at any time from Settings
+- You can delete individual entries, or use Clear My Data in the app
+- Clear My Data permanently deletes your journal, letters, attached photo copies, temporary export files, and settings from this device. It does not affect originals in your phone's photo library
+- Uninstalling the app removes your journal from your device
+- Backups in iCloud Drive and files you exported are not removed by these actions. You can delete them yourself
+
+## Children
+
+Dear Again is not directed at children under 13. The app does not collect personal information from anyone, including children. The only data that leaves the device is ML Kit's technical diagnostics on Android, described above.
 
 ## Changes
 
-We may update this policy. Changes will be posted here. Continued use of the app after changes means you accept the updated policy.
+We may update this policy. Changes will be posted at this address, with a new effective date.
 
 ## Contact
 
